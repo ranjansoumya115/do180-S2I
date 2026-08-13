@@ -1,1 +1,24 @@
-Hello J2C Technologies ......Best Openshift Traiining Institute in INDIA !!!!!!!!
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome to J2C Technologies</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Best Openshift Training Institute in INDIA!</h1>
+</body>
+</html>
